@@ -6,7 +6,7 @@ Welcome to the official documentation for **NexoriaCore**, the foundational mult
 
 ## 1. Installation
 
-1. Download the latest `NexoriaCore-1.0.0.jar` from [Modrinth](https://modrinth.com/plugin/nexoria-core).
+1. Download the latest `NexoriaCore-1.0.0.jar` from [Modrinth](https://modrinth.com/plugin/nexoriacore).
 2. Place the `.jar` file into your server's `plugins/` directory.
 3. Ensure your server is running on **Java 25+** (or modern OpenJDK runtime) with **Paper**, **Purpur**, or **Folia**.
 4. Start or restart your server to generate default configuration files.
